@@ -45,7 +45,7 @@ export function Skills() {
                 {items.map((skill) => (
                   <span 
                     key={skill}
-                    className="px-3 py-1 text-sm bg-primary/10 text-primary-foreground rounded-full border border-primary/20"
+                    className="px-3 py-1 text-sm bg-primary/10 text-primary rounded-full border border-primary/20"
                   >
                     {skill}
                   </span>

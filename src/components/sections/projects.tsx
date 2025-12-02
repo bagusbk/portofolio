@@ -78,7 +78,7 @@ export function Projects() {
                 <CardContent>
                   <div className="flex flex-wrap gap-2 mt-auto">
                     {project.tags.map((tag) => (
-                      <Badge key={tag} variant="secondary" className="bg-primary/10 text-primary-foreground border-primary/20 hover:bg-primary/20">
+                      <Badge key={tag} className="bg-primary/20 text-white border border-primary/30">
                         {tag}
                       </Badge>
                     ))}
